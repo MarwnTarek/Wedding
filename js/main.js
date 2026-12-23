@@ -31,7 +31,7 @@ nav.querySelectorAll("a").forEach(function (a) {
   });
 });
 
-let startDate = new Date("2024-07-20T00:00:00");
+let startDate = new Date("2024-07-19T00:00:00");
 
 let yearsEl = document.getElementById("years");
 let monthsEl = document.getElementById("months");
